@@ -1,0 +1,1 @@
+Générer tailwind.css avec npm run build:css.
