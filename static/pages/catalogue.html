@@ -1,1 +1,332 @@
-<!doctype html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>ModelBox — Catalogue</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600;700&family=Plus+Jakarta+Sans:wght@600;700&family=Source+Code+Pro:wght@500&display=swap" rel="stylesheet"><link href="../assets/css/tailwind.css" rel="stylesheet"></head><body class="flex min-h-screen flex-col bg-page font-body text-ink"><header class="border-b border-orange-100 bg-white"><div class="mx-auto flex h-16 max-w-6xl items-center justify-between px-5"><a href="catalogue.html" class="font-display text-xl font-bold">🟧 ModelBox</a><nav class="flex gap-5 text-sm font-semibold"><a class="border-b-2 py-5 text-brand border-brand" href="catalogue.html">Catalogue</a><a class="border-b-2 py-5 text-stone-600 border-transparent" href="comparateur.html">Comparateur <span class="rounded-full bg-brand px-2 py-1 text-white">2</span></a></nav></div></header><main class="mx-auto w-full max-w-6xl flex-1 px-5 py-10"><section class="mb-8 flex flex-col justify-between gap-5 md:flex-row md:items-end"><div class="max-w-2xl"><p class="mb-2 text-sm font-semibold uppercase tracking-widest text-brand">Explorer les IA</p><h1 class="font-display text-3xl font-bold sm:text-4xl">Catalogue des modèles LLM</h1><p class="mt-3 leading-7 text-stone-600">Parcourez les modèles disponibles sur le marché, filtrez par fournisseur et sélectionnez jusqu’à 3 modèles à comparer côte à côte.</p></div><a href="comparateur.html" class="w-fit rounded-lg bg-brand px-5 py-3 text-sm font-semibold text-white">Comparer la sélection (2/3)</a></section><section class="mb-8 flex flex-col gap-4 rounded-xl border border-orange-100 bg-white p-4 md:flex-row md:items-center"><input disabled placeholder="Rechercher par nom ou fournisseur..." class="flex-1 rounded-lg border-stone-200 bg-stone-50 px-4 py-3 text-sm"><label class="text-sm font-semibold text-stone-600">Fournisseur <select disabled class="ml-2 rounded-lg border-stone-200 bg-stone-50 px-3 py-3"><option>Tous les fournisseurs (5)</option><option>Anthropic</option><option>OpenAI</option><option>Google</option><option>Mistral AI</option><option>DeepSeek</option></select></label><span class="font-mono text-xs text-stone-500">9 modèles affichés</span></section><section class="grid gap-5 md:grid-cols-2 lg:grid-cols-3"><article class="flex flex-col justify-between gap-5 rounded-xl border border-orange-100 bg-white p-5 shadow-sm"><div class="space-y-3"><div class="flex flex-wrap items-center justify-between gap-2"><span class="text-xs font-semibold text-muted">Anthropic · Multimodal</span><div><span class="rounded px-2 py-1 text-xs font-semibold bg-green-100 text-green-800">Disponible</span></div></div><h2 class="font-display text-lg font-bold">Claude Opus 5.6</h2><p class="min-h-12 text-sm leading-6 text-stone-600">Modèle haut de gamme d’Anthropic, conçu pour le code et les tâches d’agent de longue durée.</p></div><div class="grid grid-cols-3 gap-2 border-y border-stone-100 py-3 text-xs"><div><p class="text-stone-500">Contexte</p><b class="font-mono">1M</b></div><div><p class="text-stone-500">Entrée</p><b class="font-mono">$4 / 1M</b></div><div><p class="text-stone-500">Sortie</p><b class="font-mono">$20 / 1M</b></div></div><div class="flex items-center justify-between"><a class="text-sm font-semibold text-brand hover:underline" href="models/model-1.html">Voir la fiche</a><button disabled class="cursor-not-allowed rounded-lg border px-3 py-2 text-xs text-stone-400">+ Comparer</button></div></article><article class="flex flex-col justify-between gap-5 rounded-xl border border-orange-100 bg-white p-5 shadow-sm"><div class="space-y-3"><div class="flex flex-wrap items-center justify-between gap-2"><span class="text-xs font-semibold text-muted">Anthropic · Multimodal</span><div><span class="rounded px-2 py-1 text-xs font-semibold bg-green-100 text-green-800">Disponible</span></div></div><h2 class="font-display text-lg font-bold">Claude Sonnet 5.6</h2><p class="min-h-12 text-sm leading-6 text-stone-600">Modèle intermédiaire d’Anthropic, pour le code, les agents et les usages en entreprise bien cadrés.</p></div><div class="grid grid-cols-3 gap-2 border-y border-stone-100 py-3 text-xs"><div><p class="text-stone-500">Contexte</p><b class="font-mono">1M</b></div><div><p class="text-stone-500">Entrée</p><b class="font-mono">$2 / 1M</b></div><div><p class="text-stone-500">Sortie</p><b class="font-mono">$10 / 1M</b></div></div><div class="flex items-center justify-between"><a class="text-sm font-semibold text-brand hover:underline" href="models/model-2.html">Voir la fiche</a><button disabled class="cursor-not-allowed rounded-lg border px-3 py-2 text-xs text-stone-400">+ Comparer</button></div></article><article class="flex flex-col justify-between gap-5 rounded-xl border border-orange-100 bg-white p-5 shadow-sm"><div class="space-y-3"><div class="flex flex-wrap items-center justify-between gap-2"><span class="text-xs font-semibold text-muted">Anthropic · Multimodal</span><div><span class="rounded px-2 py-1 text-xs font-semibold bg-red-100 text-red-800">Déprécié</span></div></div><h2 class="font-display text-lg font-bold">Claude Sonnet 4.5</h2><p class="min-h-12 text-sm leading-6 text-stone-600">Ancienne génération de Sonnet, dépréciée puis retirée de l’API Claude ; Anthropic recommande de passer à Sonnet 5.5.</p></div><div class="grid grid-cols-3 gap-2 border-y border-stone-100 py-3 text-xs"><div><p class="text-stone-500">Contexte</p><b class="font-mono">200K</b></div><div><p class="text-stone-500">Entrée</p><b class="font-mono">$3 / 1M</b></div><div><p class="text-stone-500">Sortie</p><b class="font-mono">$15 / 1M</b></div></div><div class="flex items-center justify-between"><a class="text-sm font-semibold text-brand hover:underline" href="models/model-3.html">Voir la fiche</a><button disabled class="cursor-not-allowed rounded-lg border px-3 py-2 text-xs text-stone-400">+ Comparer</button></div></article><article class="flex flex-col justify-between gap-5 rounded-xl border border-orange-100 bg-white p-5 shadow-sm"><div class="space-y-3"><div class="flex flex-wrap items-center justify-between gap-2"><span class="text-xs font-semibold text-muted">OpenAI · Multimodal</span><div><span class="rounded px-2 py-1 text-xs font-semibold bg-green-100 text-green-800">Disponible</span></div></div><h2 class="font-display text-lg font-bold">GPT-6.2 Astra</h2><p class="min-h-12 text-sm leading-6 text-stone-600">Modèle de pointe d’OpenAI, destiné aux projets longs et difficiles.</p></div><div class="grid grid-cols-3 gap-2 border-y border-stone-100 py-3 text-xs"><div><p class="text-stone-500">Contexte</p><b class="font-mono">1,05M</b></div><div><p class="text-stone-500">Entrée</p><b class="font-mono">$8 / 1M</b></div><div><p class="text-stone-500">Sortie</p><b class="font-mono">$40 / 1M</b></div></div><div class="flex items-center justify-between"><a class="text-sm font-semibold text-brand hover:underline" href="models/model-4.html">Voir la fiche</a><button disabled class="cursor-not-allowed rounded-lg border px-3 py-2 text-xs text-stone-400">+ Comparer</button></div></article><article class="flex flex-col justify-between gap-5 rounded-xl border border-orange-100 bg-white p-5 shadow-sm"><div class="space-y-3"><div class="flex flex-wrap items-center justify-between gap-2"><span class="text-xs font-semibold text-muted">OpenAI · Multimodal</span><div><span class="rounded px-2 py-1 text-xs font-semibold bg-green-100 text-green-800">Disponible</span></div></div><h2 class="font-display text-lg font-bold">GPT-6.2 Sol</h2><p class="min-h-12 text-sm leading-6 text-stone-600">Modèle polyvalent d’OpenAI pour le travail quotidien : code, agents, texte et images en entrée.</p></div><div class="grid grid-cols-3 gap-2 border-y border-stone-100 py-3 text-xs"><div><p class="text-stone-500">Contexte</p><b class="font-mono">1,05M</b></div><div><p class="text-stone-500">Entrée</p><b class="font-mono">$2 / 1M</b></div><div><p class="text-stone-500">Sortie</p><b class="font-mono">$10 / 1M</b></div></div><div class="flex items-center justify-between"><a class="text-sm font-semibold text-brand hover:underline" href="models/model-5.html">Voir la fiche</a><button disabled class="cursor-not-allowed rounded-lg border px-3 py-2 text-xs text-stone-400">+ Comparer</button></div></article><article class="flex flex-col justify-between gap-5 rounded-xl border border-orange-100 bg-white p-5 shadow-sm"><div class="space-y-3"><div class="flex flex-wrap items-center justify-between gap-2"><span class="text-xs font-semibold text-muted">Google · Multimodal</span><div><span class="rounded px-2 py-1 text-xs font-semibold bg-green-100 text-green-800">Disponible</span></div></div><h2 class="font-display text-lg font-bold">Gemini 3.8 Flash</h2><p class="min-h-12 text-sm leading-6 text-stone-600">Modèle Flash de Google, rapide, pour l’ingénierie logicielle et les agents ; accepte texte, image, audio et vidéo.</p></div><div class="grid grid-cols-3 gap-2 border-y border-stone-100 py-3 text-xs"><div><p class="text-stone-500">Contexte</p><b class="font-mono">1,05M</b></div><div><p class="text-stone-500">Entrée</p><b class="font-mono">$1.5 / 1M</b></div><div><p class="text-stone-500">Sortie</p><b class="font-mono">$7.5 / 1M</b></div></div><div class="flex items-center justify-between"><a class="text-sm font-semibold text-brand hover:underline" href="models/model-6.html">Voir la fiche</a><button disabled class="cursor-not-allowed rounded-lg border px-3 py-2 text-xs text-stone-400">+ Comparer</button></div></article><article class="flex flex-col justify-between gap-5 rounded-xl border border-orange-100 bg-white p-5 shadow-sm"><div class="space-y-3"><div class="flex flex-wrap items-center justify-between gap-2"><span class="text-xs font-semibold text-muted">Google · Multimodal</span><div><span class="rounded px-2 py-1 text-xs font-semibold bg-amber-100 text-amber-800">Préversion</span></div></div><h2 class="font-display text-lg font-bold">Gemini 3.1 Pro Preview</h2><p class="min-h-12 text-sm leading-6 text-stone-600">Modèle de raisonnement avancé de Google, encore en préversion publique.</p></div><div class="grid grid-cols-3 gap-2 border-y border-stone-100 py-3 text-xs"><div><p class="text-stone-500">Contexte</p><b class="font-mono">1,05M</b></div><div><p class="text-stone-500">Entrée</p><b class="font-mono">$2 / 1M</b></div><div><p class="text-stone-500">Sortie</p><b class="font-mono">$12 / 1M</b></div></div><div class="flex items-center justify-between"><a class="text-sm font-semibold text-brand hover:underline" href="models/model-7.html">Voir la fiche</a><button disabled class="cursor-not-allowed rounded-lg border px-3 py-2 text-xs text-stone-400">+ Comparer</button></div></article><article class="flex flex-col justify-between gap-5 rounded-xl border border-orange-100 bg-white p-5 shadow-sm"><div class="space-y-3"><div class="flex flex-wrap items-center justify-between gap-2"><span class="text-xs font-semibold text-muted">Mistral AI · Multimodal</span><div><span class="mr-1 rounded bg-teal-100 px-2 py-1 text-xs text-teal-800">Open Weights</span><span class="rounded px-2 py-1 text-xs font-semibold bg-green-100 text-green-800">Disponible</span></div></div><h2 class="font-display text-lg font-bold">Mistral Large 4</h2><p class="min-h-12 text-sm leading-6 text-stone-600">Modèle généraliste multimodal de Mistral AI, à architecture Mixture-of-Experts, dont les poids sont publics.</p></div><div class="grid grid-cols-3 gap-2 border-y border-stone-100 py-3 text-xs"><div><p class="text-stone-500">Contexte</p><b class="font-mono">1M</b></div><div><p class="text-stone-500">Entrée</p><b class="font-mono">$0.7 / 1M</b></div><div><p class="text-stone-500">Sortie</p><b class="font-mono">$2.1 / 1M</b></div></div><div class="flex items-center justify-between"><a class="text-sm font-semibold text-brand hover:underline" href="models/model-8.html">Voir la fiche</a><button disabled class="cursor-not-allowed rounded-lg border px-3 py-2 text-xs text-stone-400">+ Comparer</button></div></article><article class="flex flex-col justify-between gap-5 rounded-xl border border-orange-100 bg-white p-5 shadow-sm"><div class="space-y-3"><div class="flex flex-wrap items-center justify-between gap-2"><span class="text-xs font-semibold text-muted">DeepSeek · Texte</span><div><span class="mr-1 rounded bg-teal-100 px-2 py-1 text-xs text-teal-800">Open Weights</span><span class="rounded px-2 py-1 text-xs font-semibold bg-green-100 text-green-800">Disponible</span></div></div><h2 class="font-display text-lg font-bold">DeepSeek V4 Pro</h2><p class="min-h-12 text-sm leading-6 text-stone-600">Grand modèle Mixture-of-Experts de DeepSeek, publié en open weights sous licence MIT.</p></div><div class="grid grid-cols-3 gap-2 border-y border-stone-100 py-3 text-xs"><div><p class="text-stone-500">Contexte</p><b class="font-mono">1M</b></div><div><p class="text-stone-500">Entrée</p><b class="font-mono">$1.32 / 1M</b></div><div><p class="text-stone-500">Sortie</p><b class="font-mono">$3.96 / 1M</b></div></div><div class="flex items-center justify-between"><a class="text-sm font-semibold text-brand hover:underline" href="models/model-9.html">Voir la fiche</a><button disabled class="cursor-not-allowed rounded-lg border px-3 py-2 text-xs text-stone-400">+ Comparer</button></div></article></section><p class="mt-6 text-xs text-stone-500">T01 : recherche, filtre et sélection sont uniquement représentés visuellement. Le comportement sera ajouté avec Angular.</p></main><footer class="mt-auto border-t border-orange-100 bg-stone-100"><div class="mx-auto flex max-w-6xl justify-between gap-2 px-5 py-6 text-sm text-stone-500"><span>ModelBox — Catalogue et comparateur de modèles LLM</span><span>9 modèles · 5 fournisseurs</span></div></footer></body></html>
+<!doctype html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ModelBox — Catalogue</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600;700&family=Plus+Jakarta+Sans:wght@600;700&family=Source+Code+Pro:wght@500&display=swap"
+        rel="stylesheet">
+    <link href="../assets/css/tailwind.css" rel="stylesheet">
+</head>
+
+<body class="flex min-h-screen flex-col bg-page font-body text-ink">
+    <header class="border-b border-orange-100 bg-white">
+        <div class="mx-auto flex h-16 max-w-6xl items-center justify-between px-5"><a href="catalogue.html"
+                class="font-display text-xl font-bold">🟧 ModelBox</a>
+            <nav class="flex gap-5 text-sm font-semibold"><a class="border-b-2 py-5 text-brand border-brand"
+                    href="catalogue.html">Catalogue</a><a class="border-b-2 py-5 text-stone-600 border-transparent"
+                    href="comparateur.html">Comparateur <span
+                        class="rounded-full bg-brand px-2 py-1 text-white">2</span></a></nav>
+        </div>
+    </header>
+    <main class="mx-auto w-full max-w-6xl flex-1 px-5 py-10">
+        <section class="mb-8 flex flex-col justify-between gap-5 md:flex-row md:items-end">
+            <div class="max-w-2xl">
+                <p class="mb-2 text-sm font-semibold uppercase tracking-widest text-brand">Explorer les IA</p>
+                <h1 class="font-display text-3xl font-bold sm:text-4xl">Catalogue des modèles LLM</h1>
+                <p class="mt-3 leading-7 text-stone-600">Parcourez les modèles disponibles sur le marché, filtrez par
+                    fournisseur et sélectionnez jusqu’à 3 modèles à comparer côte à côte.</p>
+            </div><a href="comparateur.html"
+                class="w-fit rounded-lg bg-brand px-5 py-3 text-sm font-semibold text-white">Comparer la sélection
+                (2/3)</a>
+        </section>
+        <section
+            class="mb-8 flex flex-col gap-4 rounded-xl border border-orange-100 bg-white p-4 md:flex-row md:items-center">
+            <input disabled placeholder="Rechercher par nom ou fournisseur..."
+                class="flex-1 rounded-lg border-stone-200 bg-stone-50 px-4 py-3 text-sm"><label
+                class="text-sm font-semibold text-stone-600">Fournisseur <select disabled
+                    class="ml-2 rounded-lg border-stone-200 bg-stone-50 px-3 py-3">
+                    <option>Tous les fournisseurs (5)</option>
+                    <option>Anthropic</option>
+                    <option>OpenAI</option>
+                    <option>Google</option>
+                    <option>Mistral AI</option>
+                    <option>DeepSeek</option>
+                </select></label><span class="font-mono text-xs text-stone-500">9 modèles affichés</span></section>
+        <section class="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+            <article
+                class="flex flex-col justify-between gap-5 rounded-xl border border-orange-100 bg-white p-5 shadow-sm">
+                <div class="space-y-3">
+                    <div class="flex flex-wrap items-center justify-between gap-2"><span
+                            class="text-xs font-semibold text-muted">Anthropic · Multimodal</span>
+                        <div><span
+                                class="rounded px-2 py-1 text-xs font-semibold bg-green-100 text-green-800">Disponible</span>
+                        </div>
+                    </div>
+                    <h2 class="font-display text-lg font-bold">Claude Opus 5.6</h2>
+                    <p class="min-h-12 text-sm leading-6 text-stone-600">Modèle haut de gamme d’Anthropic, conçu pour le
+                        code et les tâches d’agent de longue durée.</p>
+                </div>
+                <div class="grid grid-cols-3 gap-2 border-y border-stone-100 py-3 text-xs">
+                    <div>
+                        <p class="text-stone-500">Contexte</p><b class="font-mono">1M</b>
+                    </div>
+                    <div>
+                        <p class="text-stone-500">Entrée</p><b class="font-mono">$4 / 1M</b>
+                    </div>
+                    <div>
+                        <p class="text-stone-500">Sortie</p><b class="font-mono">$20 / 1M</b>
+                    </div>
+                </div>
+                <div class="flex items-center justify-between"><a
+                        class="text-sm font-semibold text-brand hover:underline" href="models/model-1.html">Voir la
+                        fiche</a><button disabled
+                        class="cursor-not-allowed rounded-lg border px-3 py-2 text-xs text-stone-400">+
+                        Comparer</button></div>
+            </article>
+            <article
+                class="flex flex-col justify-between gap-5 rounded-xl border border-orange-100 bg-white p-5 shadow-sm">
+                <div class="space-y-3">
+                    <div class="flex flex-wrap items-center justify-between gap-2"><span
+                            class="text-xs font-semibold text-muted">Anthropic · Multimodal</span>
+                        <div><span
+                                class="rounded px-2 py-1 text-xs font-semibold bg-green-100 text-green-800">Disponible</span>
+                        </div>
+                    </div>
+                    <h2 class="font-display text-lg font-bold">Claude Sonnet 5.6</h2>
+                    <p class="min-h-12 text-sm leading-6 text-stone-600">Modèle intermédiaire d’Anthropic, pour le code,
+                        les agents et les usages en entreprise bien cadrés.</p>
+                </div>
+                <div class="grid grid-cols-3 gap-2 border-y border-stone-100 py-3 text-xs">
+                    <div>
+                        <p class="text-stone-500">Contexte</p><b class="font-mono">1M</b>
+                    </div>
+                    <div>
+                        <p class="text-stone-500">Entrée</p><b class="font-mono">$2 / 1M</b>
+                    </div>
+                    <div>
+                        <p class="text-stone-500">Sortie</p><b class="font-mono">$10 / 1M</b>
+                    </div>
+                </div>
+                <div class="flex items-center justify-between"><a
+                        class="text-sm font-semibold text-brand hover:underline" href="models/model-2.html">Voir la
+                        fiche</a><button disabled
+                        class="cursor-not-allowed rounded-lg border px-3 py-2 text-xs text-stone-400">+
+                        Comparer</button></div>
+            </article>
+            <article
+                class="flex flex-col justify-between gap-5 rounded-xl border border-orange-100 bg-white p-5 shadow-sm">
+                <div class="space-y-3">
+                    <div class="flex flex-wrap items-center justify-between gap-2"><span
+                            class="text-xs font-semibold text-muted">Anthropic · Multimodal</span>
+                        <div><span
+                                class="rounded px-2 py-1 text-xs font-semibold bg-red-100 text-red-800">Déprécié</span>
+                        </div>
+                    </div>
+                    <h2 class="font-display text-lg font-bold">Claude Sonnet 4.5</h2>
+                    <p class="min-h-12 text-sm leading-6 text-stone-600">Ancienne génération de Sonnet, dépréciée puis
+                        retirée de l’API Claude ; Anthropic recommande de passer à Sonnet 5.5.</p>
+                </div>
+                <div class="grid grid-cols-3 gap-2 border-y border-stone-100 py-3 text-xs">
+                    <div>
+                        <p class="text-stone-500">Contexte</p><b class="font-mono">200K</b>
+                    </div>
+                    <div>
+                        <p class="text-stone-500">Entrée</p><b class="font-mono">$3 / 1M</b>
+                    </div>
+                    <div>
+                        <p class="text-stone-500">Sortie</p><b class="font-mono">$15 / 1M</b>
+                    </div>
+                </div>
+                <div class="flex items-center justify-between"><a
+                        class="text-sm font-semibold text-brand hover:underline" href="models/model-3.html">Voir la
+                        fiche</a><button disabled
+                        class="cursor-not-allowed rounded-lg border px-3 py-2 text-xs text-stone-400">+
+                        Comparer</button></div>
+            </article>
+            <article
+                class="flex flex-col justify-between gap-5 rounded-xl border border-orange-100 bg-white p-5 shadow-sm">
+                <div class="space-y-3">
+                    <div class="flex flex-wrap items-center justify-between gap-2"><span
+                            class="text-xs font-semibold text-muted">OpenAI · Multimodal</span>
+                        <div><span
+                                class="rounded px-2 py-1 text-xs font-semibold bg-green-100 text-green-800">Disponible</span>
+                        </div>
+                    </div>
+                    <h2 class="font-display text-lg font-bold">GPT-6.2 Astra</h2>
+                    <p class="min-h-12 text-sm leading-6 text-stone-600">Modèle de pointe d’OpenAI, destiné aux projets
+                        longs et difficiles.</p>
+                </div>
+                <div class="grid grid-cols-3 gap-2 border-y border-stone-100 py-3 text-xs">
+                    <div>
+                        <p class="text-stone-500">Contexte</p><b class="font-mono">1,05M</b>
+                    </div>
+                    <div>
+                        <p class="text-stone-500">Entrée</p><b class="font-mono">$8 / 1M</b>
+                    </div>
+                    <div>
+                        <p class="text-stone-500">Sortie</p><b class="font-mono">$40 / 1M</b>
+                    </div>
+                </div>
+                <div class="flex items-center justify-between"><a
+                        class="text-sm font-semibold text-brand hover:underline" href="models/model-4.html">Voir la
+                        fiche</a><button disabled
+                        class="cursor-not-allowed rounded-lg border px-3 py-2 text-xs text-stone-400">+
+                        Comparer</button></div>
+            </article>
+            <article
+                class="flex flex-col justify-between gap-5 rounded-xl border border-orange-100 bg-white p-5 shadow-sm">
+                <div class="space-y-3">
+                    <div class="flex flex-wrap items-center justify-between gap-2"><span
+                            class="text-xs font-semibold text-muted">OpenAI · Multimodal</span>
+                        <div><span
+                                class="rounded px-2 py-1 text-xs font-semibold bg-green-100 text-green-800">Disponible</span>
+                        </div>
+                    </div>
+                    <h2 class="font-display text-lg font-bold">GPT-6.2 Sol</h2>
+                    <p class="min-h-12 text-sm leading-6 text-stone-600">Modèle polyvalent d’OpenAI pour le travail
+                        quotidien : code, agents, texte et images en entrée.</p>
+                </div>
+                <div class="grid grid-cols-3 gap-2 border-y border-stone-100 py-3 text-xs">
+                    <div>
+                        <p class="text-stone-500">Contexte</p><b class="font-mono">1,05M</b>
+                    </div>
+                    <div>
+                        <p class="text-stone-500">Entrée</p><b class="font-mono">$2 / 1M</b>
+                    </div>
+                    <div>
+                        <p class="text-stone-500">Sortie</p><b class="font-mono">$10 / 1M</b>
+                    </div>
+                </div>
+                <div class="flex items-center justify-between"><a
+                        class="text-sm font-semibold text-brand hover:underline" href="models/model-5.html">Voir la
+                        fiche</a><button disabled
+                        class="cursor-not-allowed rounded-lg border px-3 py-2 text-xs text-stone-400">+
+                        Comparer</button></div>
+            </article>
+            <article
+                class="flex flex-col justify-between gap-5 rounded-xl border border-orange-100 bg-white p-5 shadow-sm">
+                <div class="space-y-3">
+                    <div class="flex flex-wrap items-center justify-between gap-2"><span
+                            class="text-xs font-semibold text-muted">Google · Multimodal</span>
+                        <div><span
+                                class="rounded px-2 py-1 text-xs font-semibold bg-green-100 text-green-800">Disponible</span>
+                        </div>
+                    </div>
+                    <h2 class="font-display text-lg font-bold">Gemini 3.8 Flash</h2>
+                    <p class="min-h-12 text-sm leading-6 text-stone-600">Modèle Flash de Google, rapide, pour
+                        l’ingénierie logicielle et les agents ; accepte texte, image, audio et vidéo.</p>
+                </div>
+                <div class="grid grid-cols-3 gap-2 border-y border-stone-100 py-3 text-xs">
+                    <div>
+                        <p class="text-stone-500">Contexte</p><b class="font-mono">1,05M</b>
+                    </div>
+                    <div>
+                        <p class="text-stone-500">Entrée</p><b class="font-mono">$1.5 / 1M</b>
+                    </div>
+                    <div>
+                        <p class="text-stone-500">Sortie</p><b class="font-mono">$7.5 / 1M</b>
+                    </div>
+                </div>
+                <div class="flex items-center justify-between"><a
+                        class="text-sm font-semibold text-brand hover:underline" href="models/model-6.html">Voir la
+                        fiche</a><button disabled
+                        class="cursor-not-allowed rounded-lg border px-3 py-2 text-xs text-stone-400">+
+                        Comparer</button></div>
+            </article>
+            <article
+                class="flex flex-col justify-between gap-5 rounded-xl border border-orange-100 bg-white p-5 shadow-sm">
+                <div class="space-y-3">
+                    <div class="flex flex-wrap items-center justify-between gap-2"><span
+                            class="text-xs font-semibold text-muted">Google · Multimodal</span>
+                        <div><span
+                                class="rounded px-2 py-1 text-xs font-semibold bg-amber-100 text-amber-800">Préversion</span>
+                        </div>
+                    </div>
+                    <h2 class="font-display text-lg font-bold">Gemini 3.1 Pro Preview</h2>
+                    <p class="min-h-12 text-sm leading-6 text-stone-600">Modèle de raisonnement avancé de Google, encore
+                        en préversion publique.</p>
+                </div>
+                <div class="grid grid-cols-3 gap-2 border-y border-stone-100 py-3 text-xs">
+                    <div>
+                        <p class="text-stone-500">Contexte</p><b class="font-mono">1,05M</b>
+                    </div>
+                    <div>
+                        <p class="text-stone-500">Entrée</p><b class="font-mono">$2 / 1M</b>
+                    </div>
+                    <div>
+                        <p class="text-stone-500">Sortie</p><b class="font-mono">$12 / 1M</b>
+                    </div>
+                </div>
+                <div class="flex items-center justify-between"><a
+                        class="text-sm font-semibold text-brand hover:underline" href="models/model-7.html">Voir la
+                        fiche</a><button disabled
+                        class="cursor-not-allowed rounded-lg border px-3 py-2 text-xs text-stone-400">+
+                        Comparer</button></div>
+            </article>
+            <article
+                class="flex flex-col justify-between gap-5 rounded-xl border border-orange-100 bg-white p-5 shadow-sm">
+                <div class="space-y-3">
+                    <div class="flex flex-wrap items-center justify-between gap-2"><span
+                            class="text-xs font-semibold text-muted">Mistral AI · Multimodal</span>
+                        <div><span class="mr-1 rounded bg-teal-100 px-2 py-1 text-xs text-teal-800">Open
+                                Weights</span><span
+                                class="rounded px-2 py-1 text-xs font-semibold bg-green-100 text-green-800">Disponible</span>
+                        </div>
+                    </div>
+                    <h2 class="font-display text-lg font-bold">Mistral Large 4</h2>
+                    <p class="min-h-12 text-sm leading-6 text-stone-600">Modèle généraliste multimodal de Mistral AI, à
+                        architecture Mixture-of-Experts, dont les poids sont publics.</p>
+                </div>
+                <div class="grid grid-cols-3 gap-2 border-y border-stone-100 py-3 text-xs">
+                    <div>
+                        <p class="text-stone-500">Contexte</p><b class="font-mono">1M</b>
+                    </div>
+                    <div>
+                        <p class="text-stone-500">Entrée</p><b class="font-mono">$0.7 / 1M</b>
+                    </div>
+                    <div>
+                        <p class="text-stone-500">Sortie</p><b class="font-mono">$2.1 / 1M</b>
+                    </div>
+                </div>
+                <div class="flex items-center justify-between"><a
+                        class="text-sm font-semibold text-brand hover:underline" href="models/model-8.html">Voir la
+                        fiche</a><button disabled
+                        class="cursor-not-allowed rounded-lg border px-3 py-2 text-xs text-stone-400">+
+                        Comparer</button></div>
+            </article>
+            <article
+                class="flex flex-col justify-between gap-5 rounded-xl border border-orange-100 bg-white p-5 shadow-sm">
+                <div class="space-y-3">
+                    <div class="flex flex-wrap items-center justify-between gap-2"><span
+                            class="text-xs font-semibold text-muted">DeepSeek · Texte</span>
+                        <div><span class="mr-1 rounded bg-teal-100 px-2 py-1 text-xs text-teal-800">Open
+                                Weights</span><span
+                                class="rounded px-2 py-1 text-xs font-semibold bg-green-100 text-green-800">Disponible</span>
+                        </div>
+                    </div>
+                    <h2 class="font-display text-lg font-bold">DeepSeek V4 Pro</h2>
+                    <p class="min-h-12 text-sm leading-6 text-stone-600">Grand modèle Mixture-of-Experts de DeepSeek,
+                        publié en open weights sous licence MIT.</p>
+                </div>
+                <div class="grid grid-cols-3 gap-2 border-y border-stone-100 py-3 text-xs">
+                    <div>
+                        <p class="text-stone-500">Contexte</p><b class="font-mono">1M</b>
+                    </div>
+                    <div>
+                        <p class="text-stone-500">Entrée</p><b class="font-mono">$1.32 / 1M</b>
+                    </div>
+                    <div>
+                        <p class="text-stone-500">Sortie</p><b class="font-mono">$3.96 / 1M</b>
+                    </div>
+                </div>
+                <div class="flex items-center justify-between"><a
+                        class="text-sm font-semibold text-brand hover:underline" href="models/model-9.html">Voir la
+                        fiche</a><button disabled
+                        class="cursor-not-allowed rounded-lg border px-3 py-2 text-xs text-stone-400">+
+                        Comparer</button></div>
+            </article>
+        </section>
+        <p class="mt-6 text-xs text-stone-500">T01 : recherche, filtre et sélection sont uniquement représentés
+            visuellement. Le comportement sera ajouté avec Angular.</p>
+    </main>
+    <footer class="mt-auto border-t border-orange-100 bg-stone-100">
+        <div class="mx-auto flex max-w-6xl justify-between gap-2 px-5 py-6 text-sm text-stone-500"><span>ModelBox —
+                Catalogue et comparateur de modèles LLM</span><span>9 modèles · 5 fournisseurs</span></div>
+    </footer>
+</body>
+
+</html>
