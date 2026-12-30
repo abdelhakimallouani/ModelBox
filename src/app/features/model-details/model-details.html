@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ModelBox — Claude Opus 5.6</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600;700&family=Plus+Jakarta+Sans:wght@600;700&family=Source+Code+Pro:wght@500&display=swap"
+        rel="stylesheet">
+    <link href="../../assets/css/tailwind.css" rel="stylesheet">
+</head>
+
+<body class="flex min-h-screen flex-col bg-page font-body text-ink">
+    <header class="border-b border-orange-100 bg-white">
+        <div class="mx-auto flex h-16 max-w-6xl items-center justify-between px-5"><a href="../catalogue.html"
+                class="font-display text-xl font-bold">🟧 ModelBox</a>
+            <nav class="flex gap-5 text-sm font-semibold"><a class="border-b-2 py-5 text-brand border-brand"
+                    href="../catalogue.html">Catalogue</a><a class="border-b-2 py-5 text-stone-600 border-transparent"
+                    href="../comparateur.html">Comparateur <span
+                        class="rounded-full bg-brand px-2 py-1 text-white">2</span></a></nav>
+        </div>
+    </header>
+    <main class="mx-auto w-full max-w-6xl flex-1 px-5 py-10">
+        <div class="mb-6"><a href="../catalogue.html" class="text-sm font-semibold text-brand">← Retour au catalogue</a>
+        </div>
+        <section class="rounded-xl border border-orange-100 bg-white p-6 shadow-sm sm:p-8">
+            <div class="flex flex-col justify-between gap-5 md:flex-row">
+                <div>
+                    <div class="mb-3 flex flex-wrap items-center gap-2"><span
+                            class="text-sm font-semibold text-muted">Anthropic</span><span
+                            class="rounded px-2 py-1 text-xs font-semibold bg-green-100 text-green-800">Disponible</span><span
+                            class="rounded bg-stone-100 px-2 py-1 text-xs">Multimodal</span></div>
+                    <h1 class="font-display text-3xl font-bold">Claude Opus 5.6</h1>
+                    <p class="mt-4 max-w-3xl leading-7 text-stone-600">Modèle haut de gamme d’Anthropic, conçu pour le
+                        code et les tâches d’agent de longue durée.</p>
+                </div><button disabled class="h-fit rounded-lg bg-brand px-5 py-3 text-sm text-white opacity-60">+
+                    Comparer</button>
+            </div>
+            <div class="mt-8 grid gap-4 border-t pt-6 sm:grid-cols-2 lg:grid-cols-4">
+                <div class="rounded-lg bg-stone-50 p-4">
+                    <p class="text-xs text-stone-500">Fenêtre de contexte</p>
+                    <p class="mt-2 font-mono text-xl font-bold">1M tokens</p>
+                    <p class="text-xs text-stone-500">1,000,000 tokens</p>
+                </div>
+                <div class="rounded-lg bg-stone-50 p-4">
+                    <p class="text-xs text-stone-500">Prix en entrée</p>
+                    <p class="mt-2 font-mono text-xl font-bold">$4</p>
+                    <p class="text-xs text-stone-500">par 1M de tokens</p>
+                </div>
+                <div class="rounded-lg bg-stone-50 p-4">
+                    <p class="text-xs text-stone-500">Prix en sortie</p>
+                    <p class="mt-2 font-mono text-xl font-bold">$20</p>
+                    <p class="text-xs text-stone-500">par 1M de tokens</p>
+                </div>
+                <div class="rounded-lg bg-stone-50 p-4">
+                    <p class="text-xs text-stone-500">Date de sortie</p>
+                    <p class="mt-2 font-mono text-lg font-bold">21 déc. 2026</p>
+                    <p class="text-xs text-stone-500">2026-12-21</p>
+                </div>
+            </div>
+        </section>
+        <section class="mt-6 rounded-xl border border-orange-100 bg-white p-6">
+            <h2 class="font-display text-xl font-bold">Informations complémentaires</h2>
+            <dl class="mt-5 grid gap-5 border-t pt-5 sm:grid-cols-3">
+                <div>
+                    <dt class="text-xs text-stone-500">Fournisseur</dt>
+                    <dd>Anthropic</dd>
+                </div>
+                <div>
+                    <dt class="text-xs text-stone-500">Accès aux poids (Open Weights)</dt>
+                    <dd>Non (modèle propriétaire)</dd>
+                </div>
+                <div>
+                    <dt class="text-xs text-stone-500">Identifiant API</dt>
+                    <dd class="font-mono">id: 1</dd>
+                </div>
+            </dl>
+        </section>
+    </main>
+    <footer class="mt-auto border-t border-orange-100 bg-stone-100">
+        <div class="mx-auto flex max-w-6xl justify-between gap-2 px-5 py-6 text-sm text-stone-500"><span>ModelBox —
+                Catalogue et comparateur de modèles LLM</span><span>9 modèles · 5 fournisseurs</span></div>
+    </footer>
+</body>
+
+</html>
