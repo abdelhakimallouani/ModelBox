@@ -1,93 +1,77 @@
-<section class="min-h-screen bg-[#faf8f5] px-6 py-10">
-    <div class="max-w-5xl mx-auto">
+<main class="mx-auto w-full max-w-6xl flex-1 px-5 py-10">
 
-        <a routerLink="/" class="inline-flex items-center gap-2 text-sm text-gray-600 hover:text-orange-500 mb-8">
-            ← Retour au catalogue
-        </a>
-
-        @if (isLoading()) {
-        <div class="bg-white rounded-xl p-10 text-center">
-            Chargement du modèle...
+  @if (model(); as currentModel) {
+    <section class="rounded-xl border border-orange-100 bg-white p-6 shadow-sm sm:p-8">
+      <div class="flex flex-col justify-between gap-5 md:flex-row">
+        <div>
+          <div class="mb-3 flex flex-wrap items-center gap-2">
+            <span class="text-sm font-semibold text-muted">{{ currentModel.provider }}</span>
+            @switch (currentModel.status) {
+              @case ('available') {
+                <span class="rounded bg-green-100 px-2 py-1 text-xs font-semibold text-green-800">Disponible</span>
+              }
+              @case ('deprecated') {
+                <span class="rounded bg-red-100 px-2 py-1 text-xs font-semibold text-red-800">Déprécié</span>
+              }
+              @case ('preview') {
+                <span class="rounded bg-amber-100 px-2 py-1 text-xs font-semibold text-amber-800">Préversion</span>
+              }
+            }
+            <span class="rounded bg-stone-100 px-2 py-1 text-xs">{{ currentModel.type }}</span>
+          </div>
+          <h1 class="font-display text-3xl font-bold">{{ currentModel.name }}</h1>
+          <p class="mt-4 max-w-3xl leading-7 text-stone-600">{{ currentModel.description }}</p>
         </div>
-        }
-        @else if (errorMessage()) {
-        <div class="bg-white rounded-xl p-10 text-center border border-red-200">
-            <h2 class="text-lg font-semibold text-red-600">
-                Modèle introuvable
-            </h2>
-            <p class="text-gray-500 mt-2">{{ errorMessage() }}</p>
+        <button type="button" disabled
+          class="h-fit rounded-lg bg-brand px-5 py-3 text-sm text-white opacity-60">+ Comparer</button>
+      </div>
+
+      <div class="mt-8 grid gap-4 border-t pt-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="rounded-lg bg-stone-50 p-4">
+          <p class="text-xs text-stone-500">Fenêtre de contexte</p>
+          <p class="mt-2 font-mono text-xl font-bold">
+            @if (currentModel.contextWindow >= 1000000) {
+              {{ (currentModel.contextWindow / 1000000).toLocaleString('fr-FR', { maximumFractionDigits: 2 }) }}M tokens
+            } @else {
+              {{ (currentModel.contextWindow / 1000).toLocaleString('fr-FR', { maximumFractionDigits: 0 }) }}K tokens
+            }
+          </p>
+          <p class="text-xs text-stone-500">{{ currentModel.contextWindow.toLocaleString('en-US') }} tokens</p>
         </div>
-        }
-        @else if (model(); as currentModel) {
-        <div class="bg-white rounded-2xl border border-gray-200 p-8 shadow-sm">
-
-            <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
-                <div>
-                    <p class="text-sm text-orange-500 font-medium">
-                        {{ currentModel.provider }}
-                    </p>
-
-                    <h1 class="text-3xl font-bold text-gray-900 mt-2">
-                        {{ currentModel.name }}
-                    </h1>
-                </div>
-
-                <span class="px-3 py-1 rounded-full text-sm bg-green-100 text-green-700">
-                    {{ currentModel.status }}
-                </span>
-            </div>
-
-            <p class="text-gray-600 leading-relaxed mb-8">
-                {{ currentModel.description }}
-            </p>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-
-                <div class="bg-[#faf8f5] rounded-xl p-5">
-                    <p class="text-sm text-gray-500">Type</p>
-                    <p class="font-semibold text-gray-900 mt-2">
-                        {{ currentModel.type }}
-                    </p>
-                </div>
-
-                <div class="bg-[#faf8f5] rounded-xl p-5">
-                    <p class="text-sm text-gray-500">Fenêtre de contexte</p>
-                    <p class="font-semibold text-gray-900 mt-2">
-                        {{ currentModel.contextWindow | number }} tokens
-                    </p>
-                </div>
-
-                <div class="bg-[#faf8f5] rounded-xl p-5">
-                    <p class="text-sm text-gray-500">Prix d'entrée</p>
-                    <p class="font-semibold text-gray-900 mt-2">
-                        ${{ currentModel.inputPrice }} / 1M tokens
-                    </p>
-                </div>
-
-                <div class="bg-[#faf8f5] rounded-xl p-5">
-                    <p class="text-sm text-gray-500">Prix de sortie</p>
-                    <p class="font-semibold text-gray-900 mt-2">
-                        ${{ currentModel.outputPrice }} / 1M tokens
-                    </p>
-                </div>
-
-                <div class="bg-[#faf8f5] rounded-xl p-5">
-                    <p class="text-sm text-gray-500">Date de sortie</p>
-                    <p class="font-semibold text-gray-900 mt-2">
-                        {{ currentModel.releasedAt }}
-                    </p>
-                </div>
-
-                <div class="bg-[#faf8f5] rounded-xl p-5">
-                    <p class="text-sm text-gray-500">Open Weights</p>
-                    <p class="font-semibold text-gray-900 mt-2">
-                        {{ currentModel.openWeights ? 'Oui' : 'Non' }}
-                    </p>
-                </div>
-
-            </div>
+        <div class="rounded-lg bg-stone-50 p-4">
+          <p class="text-xs text-stone-500">Prix en entrée</p>
+          <p class="mt-2 font-mono text-xl font-bold">${{ currentModel.inputPrice | currency:'USD':'symbol':'1.2-2' }}</p>
+          <p class="text-xs text-stone-500">par 1M de tokens</p>
         </div>
-        }
+        <div class="rounded-lg bg-stone-50 p-4">
+          <p class="text-xs text-stone-500">Prix en sortie</p>
+          <p class="mt-2 font-mono text-xl font-bold">${{ currentModel.outputPrice | currency:'USD':'symbol':'1.2-2' }}</p>
+          <p class="text-xs text-stone-500">par 1M de tokens</p>
+        </div>
+        <div class="rounded-lg bg-stone-50 p-4">
+          <p class="text-xs text-stone-500">Date de sortie</p>
+          <p class="mt-2 font-mono text-lg font-bold">{{ currentModel.releasedAt | date:'d MMM y':undefined:'fr-FR' }}</p>
+          <p class="text-xs text-stone-500">{{ currentModel.releasedAt | date:'yyyy-MM-dd' }}</p>
+        </div>
+      </div>
+    </section>
 
-    </div>
-</section>
+    <section class="mt-6 rounded-xl border border-orange-100 bg-white p-6">
+      <h2 class="font-display text-xl font-bold">Informations complémentaires</h2>
+      <dl class="mt-5 grid gap-5 border-t pt-5 sm:grid-cols-3">
+        <div>
+          <dt class="text-xs text-stone-500">Fournisseur</dt>
+          <dd>{{ currentModel.provider }}</dd>
+        </div>
+        <div>
+          <dt class="text-xs text-stone-500">Accès aux poids (Open Weights)</dt>
+          <dd>{{ currentModel.openWeights ? 'Oui (poids publics)' : 'Non (modèle propriétaire)' }}</dd>
+        </div>
+        <div>
+          <dt class="text-xs text-stone-500">Identifiant API</dt>
+          <dd class="font-mono">id: {{ currentModel.id }}</dd>
+        </div>
+      </dl>
+    </section>
+  }
+</main>

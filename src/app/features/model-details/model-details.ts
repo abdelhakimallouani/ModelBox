@@ -1,13 +1,14 @@
 import { Component, inject, OnInit, signal } from '@angular/core';
 import { ActivatedRoute, RouterLink } from '@angular/router';
+import { CurrencyPipe, DatePipe } from '@angular/common';
+
 import { ModelService } from '../../core/services/model.service';
 import { Model } from '../../models/model.interface';
-import { DecimalPipe } from '@angular/common';
 
 @Component({
   selector: 'app-model-details',
   standalone: true,
-  imports: [RouterLink, DecimalPipe],
+  imports: [CurrencyPipe, DatePipe],
   templateUrl: './model-details.html',
   styleUrl: './model-details.css'
 })

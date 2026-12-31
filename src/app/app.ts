@@ -3,11 +3,11 @@ import { RouterOutlet } from '@angular/router';
 import { CatalogueComponent } from './features/catalogue/catalogue';
 
 @Component({
-  // imports: [RouterOutlet],
+  imports: [RouterOutlet],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
-  imports: [CatalogueComponent],
+  // imports: [CatalogueComponent],
 })
 export class App {
   protected readonly title = signal('modelbox');
