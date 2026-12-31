@@ -1,9 +1,15 @@
-import { Component } from '@angular/core';
+import { Component, input } from '@angular/core';
+import { Model } from '../../../models/model.interface';
 
 @Component({
-  imports: [],
   selector: 'app-model-card',
-  styleUrl: './model-card.css',
+  standalone: true,
+  imports: [],
   templateUrl: './model-card.html',
+  styleUrl: './model-card.css'
 })
-export class ModelCard {}
+export class ModelCardComponent {
+
+  model = input.required<Model>();
+
+}

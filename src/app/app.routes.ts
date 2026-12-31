@@ -1,3 +1,14 @@
 import { Routes } from '@angular/router';
 
-export const routes: Routes = [];
+import { CatalogueComponent } from './features/catalogue/catalogue';
+
+export const routes: Routes = [
+    {
+        path: '',
+        component: CatalogueComponent
+    },
+    {
+        path: '**',
+        redirectTo: ''
+    }
+];
