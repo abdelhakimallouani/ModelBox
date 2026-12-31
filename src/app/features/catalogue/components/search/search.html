@@ -1,5 +1,8 @@
-<!-- <input disabled placeholder="Rechercher par nom ou fournisseur..."
-                class="flex-1 rounded-lg border-stone-200 bg-stone-50 px-4 py-3 text-sm"> -->
-
-                <input placeholder="Rechercher par nom ou fournisseur..."
-  class="w-full rounded-lg border-stone-200 bg-stone-50 px-4 py-3 text-sm">
+<div>
+  <label for="model-search" class="sr-only">Rechercher un modèle</label>
+  <input id="model-search" type="search"
+    placeholder="Rechercher par nom ou fournisseur..."
+    [value]="searchTerm()"
+    (input)="onSearch($event)"
+    class="w-full rounded-lg border border-stone-200 bg-stone-50 px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-brand">
+</div>
