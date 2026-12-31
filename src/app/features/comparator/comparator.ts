@@ -6,4 +6,4 @@ import { Component } from '@angular/core';
   styleUrl: './comparator.css',
   templateUrl: './comparator.html',
 })
-export class Comparator {}
+export class ComparatorComponent {}
