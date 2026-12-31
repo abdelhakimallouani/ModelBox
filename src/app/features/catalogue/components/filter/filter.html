@@ -1,9 +1,15 @@
-<label class="text-sm font-semibold text-stone-600">Fournisseur
-    <select disabled class="ml-2 rounded-lg border-stone-200 bg-stone-50 px-3 py-3">
-        <option>Tous les fournisseurs (5)</option>
-        <option>Anthropic</option>
-        <option>OpenAI</option>
-        <option>Google</option>
-        <option>Mistral AI</option>
-        <option>DeepSeek</option>
-    </select></label>
+<div class="flex items-center gap-2">
+  <label for="provider" class="text-sm font-semibold text-stone-600">Fournisseur</label>
+
+  <select id="provider" (change)="onProviderChange($event)"
+    class="rounded-lg border border-stone-200 bg-stone-50 px-3 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-brand">
+    <option value="all" [selected]="selectedProvider() === 'all'">
+      Tous les fournisseurs ({{ providers().length }})
+    </option>
+    @for (provider of providers(); track provider.id) {
+      <option [value]="provider.name" [selected]="selectedProvider() === provider.name">
+        {{ provider.name }}
+      </option>
+    }
+  </select>
+</div>
