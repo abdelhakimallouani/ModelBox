@@ -8,11 +8,12 @@ import { ProviderService } from '../../core/services/provider.service';
 
 import { ModelCardComponent } from '../../shared/components/model-card/model-card';
 import { FilterComponent } from './components/filter/filter';
+import { SearchComponent } from './components/search/search';
 
 @Component({
   selector: 'app-catalogue',
   standalone: true,
-  imports: [ModelCardComponent, FilterComponent],
+  imports: [ModelCardComponent, FilterComponent, SearchComponent],
   templateUrl: './catalogue.html',
   styleUrl: './catalogue.css'
 })
@@ -26,18 +27,29 @@ export class CatalogueComponent implements OnInit {
 
   selectedProvider = signal<string>('all');
 
+  searchTerm = signal<string>('');
+
   isLoading = signal<boolean>(false);
 
   errorMessage = signal<string>('');
 
+
   filteredModels = computed(() => {
+
+    const allModels = this.models();
+
     const selected = this.selectedProvider();
-    if (selected === 'all') {
-      return this.models();
-    }
-    return this.models().filter(
-      model => model.provider === selected
-    );
+
+    const search = this.searchTerm().trim().toLowerCase();
+
+    return allModels.filter(model => {
+
+      const matchesProvider = selected === 'all' || model.provider === selected;
+
+      const matchesSearch = search === '' || model.name.toLowerCase().includes(search) || model.provider.toLowerCase().includes(search);
+
+      return matchesProvider && matchesSearch;
+    });
   });
 
   ngOnInit(): void {
@@ -79,5 +91,9 @@ export class CatalogueComponent implements OnInit {
   }
   onProviderChange(providerName: string): void {
     this.selectedProvider.set(providerName);
+  }
+
+  onSearchChange(value: string): void {
+    this.searchTerm.set(value);
   }
 }
