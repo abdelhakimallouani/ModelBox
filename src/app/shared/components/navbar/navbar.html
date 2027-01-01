@@ -1,1 +1,26 @@
-<p>navbar works!</p>
+<header class="border-b border-orange-100 bg-white">
+  <div class="mx-auto flex h-16 max-w-6xl items-center justify-between px-5">
+    <a routerLink="/" class="font-display text-xl font-bold">🟧 ModelBox</a>
+
+    <nav class="flex h-full gap-1 text-sm font-semibold">
+      <a routerLink="/"
+        routerLinkActive
+        ariaCurrentWhenActive="page"
+        /* [routerLinkActiveOptions]="{ exact: true }" */
+        class="flex items-center border-b-2 border-transparent px-3 text-stone-600
+               hover:border-orange-600 hover:bg-orange-50 hover:text-orange-600
+               aria-[current=page]:border-orange-600 aria-[current=page]:bg-orange-50 aria-[current=page]:text-orange-600">
+        Catalogue
+      </a>
+
+      <a routerLink="/comparator"
+        routerLinkActive
+        ariaCurrentWhenActive="page"
+        class="flex items-center gap-2 border-b-2 border-transparent px-3 text-stone-600
+               hover:border-orange-600 hover:bg-orange-50 hover:text-orange-600
+               aria-[current=page]:border-orange-600 aria-[current=page]:bg-orange-50 aria-[current=page]:text-orange-600">
+        Comparateur
+      </a>
+    </nav>
+  </div>
+</header>
